@@ -405,11 +405,11 @@
 
       const name = document.getElementById('senderName').value.trim();
       const email = document.getElementById('senderEmail').value.trim();
-      const message = document.getElementById('senderMessage').value.trim();
+      const reason = document.getElementById('senderReason').value.trim();
 
-      const subject = encodeURIComponent(`Portfolio Inquiry from ${name}`);
+      const subject = encodeURIComponent(`${reason} — ${name}`);
       const body = encodeURIComponent(
-        `Hi Jagan,\n\n${message}\n\nBest regards,\n${name}\n(${email})`
+        `Hi Jagan,\n\nReason: ${reason}\n\nBest regards,\n${name}\n(${email})`
       );
       const mailtoUrl = `mailto:jagantj28@gmail.com?subject=${subject}&body=${body}`;
 

@@ -928,7 +928,7 @@
                 required
                 minlength="2"
                 autocomplete="name"
-                placeholder="Your full name"
+                placeholder="Your name"
                 data-error="name-error"
               />
               <div id="name-error" class="error-msg">
@@ -938,47 +938,47 @@
 
             <div class="field">
               <label for="senderEmail">Email</label>
-              <span id="senderEmail-hint" class="field-hint">Format: you@example.com</span>
+              <span id="senderEmail-hint" class="field-hint">Format: you@company.com</span>
               <input
                 type="email"
                 id="senderEmail"
                 name="email"
                 required
                 autocomplete="email"
-                placeholder="you@example.com"
+                placeholder="you@company.com"
                 aria-describedby="senderEmail-hint"
                 data-error="email-error"
               />
               <div id="email-error" class="error-msg">
-                <span role="img" aria-label="Error">!</span> Enter an email address in the format you@example.com.
+                <span role="img" aria-label="Error">!</span> Enter an email address in the format you@company.com.
               </div>
             </div>
 
             <div class="field">
-              <label for="senderMessage">Message</label>
-              <textarea
-                id="senderMessage"
-                name="message"
-                rows="4"
+              <label for="senderReason">Reason</label>
+              <input
+                type="text"
+                id="senderReason"
+                name="reason"
                 required
-                minlength="10"
-                placeholder="Tell me about your project, role, or collaboration idea..."
-                data-error="message-error"
-              ></textarea>
-              <div id="message-error" class="error-msg">
-                <span role="img" aria-label="Error">!</span> Please write a short message (at least 10 characters).
+                minlength="3"
+                placeholder="Internship, job opportunity, or inquiry"
+                data-error="reason-error"
+              />
+              <div id="reason-error" class="error-msg">
+                <span role="img" aria-label="Error">!</span> Please enter a brief reason for reaching out.
               </div>
             </div>
 
             <button type="submit" class="btn btn-primary btn-block">
-              <span>Send Message to jagantj28@gmail.com</span>
+              <span>Send Email</span>
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <line x1="22" y1="2" x2="11" y2="13"></line>
                 <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
               </svg>
             </button>
 
-            <p class="form-note">Opens your default email client pre-addressed to <strong>jagantj28@gmail.com</strong>.</p>
+            <p class="form-note">Opens your email client addressed to <strong>jagantj28@gmail.com</strong>.</p>
             <div id="formFeedback" class="form-feedback" role="status" aria-live="polite" hidden></div>
           </form>
         </div>
