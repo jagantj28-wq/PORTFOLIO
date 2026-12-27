@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jagan Thozhuthumparambil Jiju — Resume</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <style>
+    @page {
+      size: A4;
+      margin: 12mm 14mm;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: #111827;
+      background: #ffffff;
+      font-size: 9.2pt;
+      line-height: 1.42;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .page {
+      max-width: 794px;
+      margin: 0 auto;
+      padding: 4px 0;
+    }
+
+    header {
+      border-bottom: 2px solid #0f172a;
+      padding-bottom: 10px;
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 20pt;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: #0f172a;
+      line-height: 1.1;
+    }
+
+    .role {
+      font-size: 9.6pt;
+      font-weight: 600;
+      color: #0f766e;
+      margin-top: 3px;
+    }
+
+    .contact-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px 12px;
+      margin-top: 6px;
+      font-size: 8.3pt;
+      color: #334155;
+    }
+
+    .contact-row a {
+      color: #1e293b;
+      text-decoration: none;
+    }
+
+    .contact-row span.sep {
+      color: #94a3b8;
+    }
+
+    section {
+      margin-bottom: 11px;
+    }
+
+    h2 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 9.6pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #0f172a;
+      border-bottom: 1px solid #cbd5e1;
+      padding-bottom: 2px;
+      margin-bottom: 6px;
+    }
+
+    .summary {
+      color: #334155;
+      font-size: 8.8pt;
+    }
+
+    .entry {
+      margin-bottom: 6px;
+      page-break-inside: avoid;
+    }
+
+    .entry-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 10px;
+    }
+
+    .entry-title {
+      font-weight: 600;
+      color: #0f172a;
+      font-size: 9pt;
+    }
+
+    .entry-meta {
+      font-size: 8.1pt;
+      color: #475569;
+      white-space: nowrap;
+      font-weight: 500;
+    }
+
+    .entry-sub {
+      font-size: 8.3pt;
+      color: #475569;
+    }
+
+    .entry-desc {
+      font-size: 8.3pt;
+      color: #334155;
+      margin-top: 1px;
+    }
+
+    .id-tag {
+      font-family: 'Consolas', 'Menlo', monospace;
+      font-size: 7.7pt;
+      color: #0f766e;
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: 110px 1fr;
+      gap: 4px 12px;
+      font-size: 8.6pt;
+    }
+
+    .skill-label {
+      font-weight: 600;
+      color: #0f172a;
+    }
+
+    .cert-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 5px 16px;
+    }
+
+    .cert-item {
+      font-size: 8.1pt;
+      line-height: 1.32;
+      page-break-inside: avoid;
+    }
+
+    .cert-title {
+      font-weight: 600;
+      color: #0f172a;
+    }
+
+    .cert-meta {
+      color: #475569;
+    }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0 18px;
+    }
+
+    .compact-list {
+      list-style: none;
+      font-size: 8.4pt;
+      color: #334155;
+    }
+
+    .compact-list li {
+      margin-bottom: 3px;
+    }
+
+    .compact-list strong {
+      color: #0f172a;
+    }
+
+    @media screen {
+      body {
+        background: #f1f5f9;
+        padding: 24px 16px;
+      }
+      .page {
+        background: #fff;
+        padding: 36px 42px;
+        border-radius: 8px;
+        box-shadow: 0 8px 30px rgba(15, 23, 42, 0.08);
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header>
+      <h1>Jagan Thozhuthumparambil Jiju</h1>
+      <div class="role">B.Tech CSE Student | AI/ML, Agentic AI, Full-Stack &amp; UI/UX Developer</div>
+      <div class="contact-row">
+        <span>Thrissur, Kerala, India</span>
+        <span class="sep">|</span>
+        <a href="mailto:jagantj28@gmail.com">jagantj28@gmail.com</a>
+        <span class="sep">|</span>
+        <a href="https://github.com/jagantj28-wq">github.com/jagantj28-wq</a>
+        <span class="sep">|</span>
+        <a href="https://www.linkedin.com/in/jagan-thozhuthumparambil-jiju-8356463a3">linkedin.com/in/jagan-thozhuthumparambil-jiju</a>
+      </div>
+    </header>
+
+    <section>
+      <h2>Summary</h2>
+      <p class="summary">
+        Computer Science &amp; Engineering undergraduate at APJ Abdul Kalam Technological University (KTU, Class of 2028) maintaining an 8.39 / 10 CGPA. Combines hands-on internships in Machine Learning, AI Fluency, and UI/UX Design with deployed AI and web systems. Active TinkerHub community member holding verified credentials from Oracle, Microsoft/freeCodeCamp, GeeksforGeeks, Kaggle, MeitY &amp; NASSCOM, and IIT Bombay.
+      </p>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <div class="entry">
+        <div class="entry-head">
+          <div class="entry-title">B.Tech in Computer Science &amp; Engineering — Vidya Academy of Science and Technology, Thrissur</div>
+          <div class="entry-meta">2024 – 2028</div>
+        </div>
+        <div class="entry-sub">APJ Abdul Kalam Technological University (KTU) &bull; Current CGPA: <strong>8.39 / 10</strong></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Technical Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-label">Languages</div>
+        <div>C, C#, Python</div>
+        <div class="skill-label">Domains</div>
+        <div>Agentic AI, Machine Learning, Generative AI / RAG, Full-Stack Web Dev, UI/UX Design, Data Analytics</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Experience &amp; Internships</h2>
+      <div class="entry">
+        <div class="entry-head">
+          <div class="entry-title">Machine Learning Intern &amp; AI Fluency Intern — FlyRank.ai</div>
+          <div class="entry-meta">Jul 2026 – Oct 2026</div>
+        </div>
+        <div class="entry-sub">Credential IDs: <span class="id-tag">FR-D11-49C64-5E4F3, FR-D11-C58B7-4AE25</span></div>
+      </div>
+      <div class="entry">
+        <div class="entry-head">
+          <div class="entry-title">UI/UX Designing Intern — Thiranex</div>
+          <div class="entry-meta">Jun 2026 – Jul 2026</div>
+        </div>
+        <div class="entry-sub">Credential ID: <span class="id-tag">THX-JUN2226-125</span></div>
+      </div>
+      <div class="entry">
+        <div class="entry-head">
+          <div class="entry-title">AI &amp; ML Intern (2-Week Program) — Qnayds LLP</div>
+          <div class="entry-meta">Jun 2026 – Jul 2026</div>
+        </div>
+        <div class="entry-sub">Reference ID: <span class="id-tag">AC0033</span></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Selected Deployed Projects</h2>
+      <div class="entry">
+        <div class="entry-head">
+          <div class="entry-title">ResQRoute — Real-Time Hazard-Aware Routing</div>
+          <div class="entry-meta"><a href="https://resqroute-real-time-hazard-aware.onrender.com">Live Demo</a></div>
+        </div>
+        <div class="entry-desc">Disaster-response routing &amp; dispatch platform featuring dynamic risk-weighted A* routing, Shapely hazard polygon penalties, multi-factor SOS triage scoring, and WebSocket-powered Leaflet.js GIS telemetry (Python, FastAPI, NetworkX, WebSockets).</div>
+      </div>
+      <div class="entry">
+        <div class="entry-head">
+          <div class="entry-title">Personal Knowledge Assistant</div>
+          <div class="entry-meta"><a href="https://personal-knowledge-assistant-1-t6mh.onrender.com/">Live Demo</a></div>
+        </div>
+        <div class="entry-desc">Multi-modal Second Brain combining hybrid RAG (FAISS vector search + Reciprocal Rank Fusion), adaptive Google Gemini / local NLP dual engine, SuperMemo SM-2 spaced repetition, AI quizzes, and ReactFlow concept graphs (Python, FastAPI, React, Vite).</div>
+      </div>
+      <div class="entry">
+        <div class="entry-head">
+          <div class="entry-title">App Development Project (FolioForge AI)</div>
+          <div class="entry-meta"><a href="https://app-development-xjvu.onrender.com">Live Demo</a></div>
+        </div>
+        <div class="entry-desc">Full-stack AI Resume &amp; Portfolio Studio with secure authentication, prompt-to-portfolio synthesis, print-ready templates, and one-click exports (React 19, Vite, Express, Node.js SQLite).</div>
+      </div>
+      <div class="entry">
+        <div class="entry-head">
+          <div class="entry-title">RGSQ Project</div>
+          <div class="entry-meta"><a href="https://project-rgsq.onrender.com">Live Demo</a></div>
+        </div>
+        <div class="entry-desc">Deployed web application hosted on Render. Source repositories available at github.com/jagantj28-wq.</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Certifications</h2>
+      <div class="cert-grid">
+        <div class="cert-item">
+          <div class="cert-title">Oracle Agentic AI Certified Foundations Associate</div>
+          <div class="cert-meta">Oracle University &bull; Aug 2026 &bull; <span class="id-tag">330645979AA126OFA</span></div>
+        </div>
+        <div class="cert-item">
+          <div class="cert-title">Foundational C# with Microsoft</div>
+          <div class="cert-meta">freeCodeCamp &amp; Microsoft &bull; Jul 2026</div>
+        </div>
+        <div class="cert-item">
+          <div class="cert-title">Building Generative AI Apps to Talk to Your Data</div>
+          <div class="cert-meta">GeeksforGeeks</div>
+        </div>
+        <div class="cert-item">
+          <div class="cert-title">Intro to Machine Learning</div>
+          <div class="cert-meta">Kaggle &bull; Dec 2026</div>
+        </div>
+        <div class="cert-item">
+          <div class="cert-title">Digital 101 (30 Hours) — Gold (85%)</div>
+          <div class="cert-meta">MeitY &amp; NASSCOM FutureSkills Prime &bull; Apr 2025 &bull; <span class="id-tag">FSP/2025/4/10202680</span></div>
+        </div>
+        <div class="cert-item">
+          <div class="cert-title">Python 3.4.3 Training (80%, 4 Credits)</div>
+          <div class="cert-meta">Spoken Tutorial, IIT Bombay &bull; Feb 2025 &bull; <span class="id-tag">4224226EB7</span></div>
+        </div>
+        <div class="cert-item">
+          <div class="cert-title">C Training (2 Credits)</div>
+          <div class="cert-meta">Spoken Tutorial, IIT Bombay &bull; Apr 2025 &bull; <span class="id-tag">4224226DCU</span></div>
+        </div>
+        <div class="cert-item">
+          <div class="cert-title">Python for Data Science (5-Day Workshop)</div>
+          <div class="cert-meta">IndeepTech &bull; Jun 2025</div>
+        </div>
+      </div>
+    </section>
+
+    <div class="two-col">
+      <section>
+        <h2>Hackathons &amp; Events</h2>
+        <ul class="compact-list">
+          <li><strong>Digital Twins in Robotics</strong> — IEEE RAS Kerala Chapter (Nov 2026)</li>
+          <li><strong>TechCon'26 Participant</strong> — Kerala Startup Mission, InfoPark Kochi (Sep 2026 | <span class="id-tag">TC26KHUTFM</span>)</li>
+          <li><strong>Student Research Grants &amp; Funding</strong> — R&amp;D Cell &amp; IIC, CE Perumon (Aug 2026)</li>
+          <li><strong>INNOVATHON-25 Participant</strong> — CSI VAST Chapter (Jan 2025)</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Activities &amp; Community</h2>
+        <ul class="compact-list">
+          <li><strong>Member</strong> — TinkerHub Community</li>
+          <li><strong>Voluntary Blood Donor</strong> — VAST / KSACS &amp; KSBTC (Mar 2025)</li>
+        </ul>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

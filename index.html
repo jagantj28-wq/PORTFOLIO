@@ -1,0 +1,1074 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jagan Thozhuthumparambil Jiju — AI/ML, Agentic AI &amp; Full-Stack Developer</title>
+  <meta name="description" content="Portfolio of Jagan Thozhuthumparambil Jiju — B.Tech CSE student at VAST (KTU, 8.39 CGPA) building practical web applications, real-time hazard-aware systems, and data-driven AI tools." />
+  <meta name="author" content="Jagan Thozhuthumparambil Jiju" />
+  <meta property="og:title" content="Jagan Thozhuthumparambil Jiju — Portfolio" />
+  <meta property="og:description" content="B.Tech CSE Student | AI/ML, Agentic AI, Full-Stack &amp; UI/UX Developer" />
+  <meta property="og:type" content="website" />
+
+  <!-- Declare dual color scheme support; inline script applies dark-mode-first default or saved user choice before paint -->
+  <meta name="color-scheme" content="light dark" />
+  <script>
+    (function () {
+      var meta = document.querySelector('meta[name="color-scheme"]');
+      try {
+        var saved = localStorage.getItem('color-scheme');
+        meta.content = saved === 'light' || saved === 'dark' ? saved : 'dark';
+      } catch (e) {
+        meta.content = 'dark';
+      }
+    })();
+  </script>
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2322d3ee'/%3E%3Cstop offset='1' stop-color='%23818cf8'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%230b0f19'/%3E%3Cpath d='M20 20h10v17c0 6-3.5 9.5-9.5 9.5-2 0-3.8-.4-5.5-1.2l1.6-5.2c1 .5 2.1.8 3.2.8 2.4 0 3.6-1.4 3.6-4.2V25.5H20V20zm15 0h15v5.5h-4.7V46h-5.6V25.5H35V20z' fill='url(%23g)'/%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="./styles.css" />
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Ambient Background Layers -->
+  <div class="bg-canvas" aria-hidden="true">
+    <div class="bg-grid"></div>
+    <div class="bg-orb orb-1"></div>
+    <div class="bg-orb orb-2"></div>
+    <div class="bg-orb orb-3"></div>
+  </div>
+
+  <!-- Top Scroll Progress Bar -->
+  <div class="scroll-progress" aria-hidden="true">
+    <div class="scroll-progress-bar" id="scrollProgressBar"></div>
+  </div>
+
+  <!-- Sticky Glass Navigation Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Jagan Thozhuthumparambil Jiju — Home">
+        <span class="brand-mark" aria-hidden="true">JTJ</span>
+        <span class="brand-name">Jagan<span class="brand-dot">.</span>dev</span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="#about">About</a></li>
+          <li><a class="nav-link" href="#skills">Skills</a></li>
+          <li><a class="nav-link" href="#experience">Experience</a></li>
+          <li><a class="nav-link" href="#projects">Projects</a></li>
+          <li><a class="nav-link" href="#certifications">Certifications</a></li>
+          <li><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn theme-toggle" id="themeToggle" aria-label="Toggle color theme">
+          <span class="theme-option theme-to-light">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+            </svg>
+            <span class="visually-hidden">Switch to light theme</span>
+          </span>
+          <span class="theme-option theme-to-dark">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+            <span class="visually-hidden">Switch to dark theme</span>
+          </span>
+        </button>
+
+        <button type="button" class="btn btn-sm btn-ghost resume-nav-btn" id="openResumeNav" aria-haspopup="dialog" aria-controls="resumeDialog">
+          Resume
+        </button>
+
+        <button type="button" class="icon-btn mobile-menu-btn" id="mobileMenuBtn" aria-label="Open navigation menu" aria-haspopup="dialog" aria-controls="mobileNavDialog">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer Dialog -->
+  <dialog id="mobileNavDialog" class="mobile-drawer" closedby="any" aria-label="Navigation menu">
+    <div class="drawer-header">
+      <span class="brand-mark" aria-hidden="true">JTJ</span>
+      <button type="button" class="icon-btn" id="closeMobileMenuBtn" aria-label="Close navigation menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <path d="M18 6 6 18M6 6l12 12"></path>
+        </svg>
+      </button>
+    </div>
+    <nav aria-label="Mobile navigation">
+      <ul class="drawer-links">
+        <li><a href="#about">About &amp; Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience &amp; Events</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#activities">Activities</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="drawer-footer">
+      <a href="./resume.pdf" download="Jagan_Thozhuthumparambil_Jiju_Resume.pdf" class="btn btn-primary btn-block">
+        Download Resume (PDF)
+      </a>
+    </div>
+  </dialog>
+
+  <main id="main-content">
+    <!-- 1. Hero Section -->
+    <section id="top" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Thrissur, Kerala, India &bull; B.Tech CSE &rsquo;28</span>
+          </div>
+
+          <h1 class="hero-title">
+            Jagan <span class="gradient-text">Thozhuthumparambil</span> Jiju
+          </h1>
+
+          <p class="hero-role">
+            B.Tech CSE Student <span class="role-pipe" aria-hidden="true">|</span> AI/ML, Agentic AI, Full-Stack &amp; UI/UX Developer
+          </p>
+
+          <p class="hero-tagline">
+            Building practical web applications, real-time hazard-aware systems, and data-driven AI tools.
+          </p>
+
+          <div class="hero-ctas">
+            <a href="#projects" class="btn btn-primary">
+              <span>View Projects</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7"></path>
+              </svg>
+            </a>
+
+            <div class="resume-cta-group">
+              <a href="./resume.pdf" download="Jagan_Thozhuthumparambil_Jiju_Resume.pdf" class="btn btn-secondary" id="downloadResumeBtn">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                  <polyline points="7 10 12 15 17 10"></polyline>
+                  <line x1="12" y1="15" x2="12" y2="3"></line>
+                </svg>
+                <span>Download Resume (PDF)</span>
+              </a>
+              <button type="button" class="btn btn-icon-label" id="openResumeHero" aria-haspopup="dialog" aria-controls="resumeDialog" title="Preview or print resume as PDF">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+                  <circle cx="12" cy="12" r="3"></circle>
+                </svg>
+                <span>Preview</span>
+              </button>
+            </div>
+
+            <a href="#contact" class="btn btn-ghost">Contact Me</a>
+          </div>
+
+          <div class="hero-socials" aria-label="Social links">
+            <a href="https://github.com/jagantj28-wq" target="_blank" rel="noopener noreferrer" class="social-pill">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.75 2.68 1.25 3.33.95.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.8 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.26 5.68.41.35.78 1.05.78 2.12 0 1.53-.01 2.77-.01 3.15 0 .31.21.67.8.55A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"></path>
+              </svg>
+              <span>GitHub</span>
+            </a>
+            <a href="https://www.linkedin.com/in/jagan-thozhuthumparambil-jiju-8356463a3" target="_blank" rel="noopener noreferrer" class="social-pill">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"></path>
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+            <a href="mailto:jagantj28@gmail.com" class="social-pill">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+              <span>jagantj28@gmail.com</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Visual Panel -->
+        <aside class="hero-card glass-card" aria-label="Profile snapshot">
+          <div class="hero-card-header">
+            <div class="terminal-dots" aria-hidden="true">
+              <span></span><span></span><span></span>
+            </div>
+            <span class="mono-label">jagan.profile.json</span>
+          </div>
+
+          <pre class="code-snapshot" aria-label="Developer profile summary in JSON"><code><span class="tok-brace">{</span>
+  <span class="tok-key">"name"</span>: <span class="tok-str">"Jagan T. Jiju"</span>,
+  <span class="tok-key">"university"</span>: <span class="tok-str">"KTU (VAST, Thrissur)"</span>,
+  <span class="tok-key">"degree"</span>: <span class="tok-str">"B.Tech CSE (2024–2028)"</span>,
+  <span class="tok-key">"cgpa"</span>: <span class="tok-num">8.39</span>,
+  <span class="tok-key">"focus"</span>: <span class="tok-brace">[</span>
+    <span class="tok-str">"Agentic AI"</span>, <span class="tok-str">"Machine Learning"</span>,
+    <span class="tok-str">"Full-Stack Web"</span>, <span class="tok-str">"UI/UX"</span>
+  <span class="tok-brace">]</span>,
+  <span class="tok-key">"community"</span>: <span class="tok-str">"TinkerHub"</span>
+<span class="tok-brace">}</span></code></pre>
+
+          <div class="snapshot-metrics">
+            <div class="metric-box">
+              <span class="metric-value">8.39</span>
+              <span class="metric-label">CGPA / 10</span>
+            </div>
+            <div class="metric-box">
+              <span class="metric-value">4</span>
+              <span class="metric-label">Live Projects</span>
+            </div>
+            <div class="metric-box">
+              <span class="metric-value">3</span>
+              <span class="metric-label">Internships</span>
+            </div>
+            <div class="metric-box">
+              <span class="metric-value">8</span>
+              <span class="metric-label">Certifications</span>
+            </div>
+          </div>
+
+          <div class="issuer-strip" aria-label="Key credential issuers">
+            <span>Oracle</span>
+            <span>Microsoft</span>
+            <span>IIT Bombay</span>
+            <span>NASSCOM</span>
+            <span>Kaggle</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 2. About Me & Education Section -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-eyebrow">01 / Profile</span>
+          <h2 class="section-title">About &amp; Education</h2>
+        </div>
+
+        <div class="about-grid">
+          <article class="glass-card about-card reveal">
+            <h3 class="card-heading">About Me</h3>
+            <p class="about-bio">
+              I am a B.Tech Computer Science &amp; Engineering undergraduate at APJ Abdul Kalam Technological University (Class of 2028) maintaining an <strong>8.39 / 10 CGPA</strong>. Driven by building software that solves tangible problems, I combine hands-on internship experience in <strong>Machine Learning</strong>, <strong>AI Fluency</strong>, and <strong>UI/UX Design</strong> with deployed full-stack web and AI projects.
+            </p>
+            <p class="about-bio">
+              Beyond coursework, I actively collaborate with the <strong>TinkerHub</strong> community and strengthen my engineering foundations through verified credentials from <strong>Oracle</strong>, <strong>Microsoft / freeCodeCamp</strong>, <strong>GeeksforGeeks</strong>, <strong>Kaggle</strong>, <strong>MeitY &amp; NASSCOM</strong>, and <strong>IIT Bombay</strong>.
+            </p>
+
+            <div class="about-highlights">
+              <span class="highlight-chip">Agentic AI &amp; RAG</span>
+              <span class="highlight-chip">Real-Time Systems</span>
+              <span class="highlight-chip">UI/UX Craft</span>
+              <span class="highlight-chip">TinkerHub Member</span>
+            </div>
+          </article>
+
+          <article id="education" class="glass-card education-card reveal">
+            <div class="edu-header">
+              <div class="edu-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                  <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                </svg>
+              </div>
+              <span class="edu-years">2024 – 2028</span>
+            </div>
+
+            <h3 class="card-heading">Education</h3>
+            <p class="edu-degree">B.Tech in Computer Science &amp; Engineering</p>
+            <p class="edu-institution">Vidya Academy of Science and Technology, Thrissur</p>
+            <p class="edu-university">APJ Abdul Kalam Technological University (KTU)</p>
+
+            <div class="cgpa-panel">
+              <div class="cgpa-row">
+                <span class="cgpa-label">Current CGPA</span>
+                <span class="cgpa-score">8.39 <span>/ 10</span></span>
+              </div>
+              <div class="cgpa-track" role="progressbar" aria-valuenow="8.39" aria-valuemin="0" aria-valuemax="10" aria-label="Current CGPA 8.39 out of 10">
+                <div class="cgpa-fill" style="width: 83.9%"></div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Skills Section -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-eyebrow">02 / Capabilities</span>
+          <h2 class="section-title">Skills &amp; Technical Focus</h2>
+        </div>
+
+        <div class="skills-layout">
+          <div class="glass-card skills-languages reveal">
+            <h3 class="card-heading">Languages</h3>
+            <p class="muted-note">Core programming foundations backed by academic coursework and verified credentials.</p>
+            <div class="lang-grid">
+              <div class="lang-card">
+                <span class="lang-badge">C</span>
+                <div>
+                  <div class="lang-name">C</div>
+                  <div class="lang-sub">Systems &amp; Core Programming</div>
+                </div>
+              </div>
+              <div class="lang-card">
+                <span class="lang-badge lang-cs">C#</span>
+                <div>
+                  <div class="lang-name">C#</div>
+                  <div class="lang-sub">Microsoft / .NET Foundations</div>
+                </div>
+              </div>
+              <div class="lang-card">
+                <span class="lang-badge lang-py">Py</span>
+                <div>
+                  <div class="lang-name">Python</div>
+                  <div class="lang-sub">AI/ML, APIs &amp; Data Science</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="glass-card skills-domains reveal">
+            <h3 class="card-heading">Domains</h3>
+            <div class="domain-grid">
+              <div class="domain-tile">
+                <svg class="domain-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="11" width="18" height="10" rx="2"></rect>
+                  <circle cx="12" cy="5" r="2"></circle>
+                  <path d="M12 7v4M8 16h.01M16 16h.01"></path>
+                </svg>
+                <h4>Agentic AI</h4>
+                <p>Autonomous tool-using workflows &amp; Oracle-certified foundations.</p>
+              </div>
+              <div class="domain-tile">
+                <svg class="domain-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 2a7 7 0 0 1 7 7c0 2.5-1.3 4.7-3.3 5.9L15 20H9l-.7-5.1A7 7 0 0 1 12 2z"></path>
+                  <path d="M9 22h6"></path>
+                </svg>
+                <h4>Machine Learning</h4>
+                <p>Supervised learning, evaluation, and practical ML pipelines.</p>
+              </div>
+              <div class="domain-tile">
+                <svg class="domain-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 3l1.9 5.8h6.1l-4.9 3.6 1.9 5.8L12 14.6 7 18.2l1.9-5.8L4 8.8h6.1z"></path>
+                </svg>
+                <h4>Generative AI / RAG</h4>
+                <p>Hybrid vector retrieval, document Q&amp;A, and grounded LLM apps.</p>
+              </div>
+              <div class="domain-tile">
+                <svg class="domain-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+                <h4>Full-Stack Web Dev</h4>
+                <p>FastAPI, Express, React, real-time WebSockets &amp; cloud deploys.</p>
+              </div>
+              <div class="domain-tile">
+                <svg class="domain-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 19l7-7 3 3-7 7-3-3z"></path>
+                  <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"></path>
+                </svg>
+                <h4>UI/UX Design</h4>
+                <p>Responsive interfaces, accessible hierarchy &amp; clean interaction.</p>
+              </div>
+              <div class="domain-tile">
+                <svg class="domain-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M3 3v18h18"></path>
+                  <path d="m19 9-5 5-4-4-3 3"></path>
+                </svg>
+                <h4>Data Analytics</h4>
+                <p>Python-based exploration, insight extraction &amp; visualization.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Experience, Hackathons & Events Timeline -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-eyebrow">03 / Journey</span>
+          <h2 class="section-title">Experience, Hackathons &amp; Events</h2>
+        </div>
+
+        <ol class="timeline">
+          <li class="timeline-item reveal">
+            <span class="timeline-marker marker-event" aria-hidden="true"></span>
+            <article class="glass-card timeline-card">
+              <div class="timeline-top">
+                <span class="type-badge badge-event">Workshop / Event</span>
+                <time class="timeline-date">Nov 2026</time>
+              </div>
+              <h3>Digital Twins in Robotics</h3>
+              <p class="timeline-org">IEEE RAS Kerala Chapter</p>
+            </article>
+          </li>
+
+          <li class="timeline-item reveal">
+            <span class="timeline-marker marker-intern" aria-hidden="true"></span>
+            <article class="glass-card timeline-card">
+              <div class="timeline-top">
+                <span class="type-badge badge-intern">Internship</span>
+                <time class="timeline-date">Jul 2026 – Oct 2026</time>
+              </div>
+              <h3>Machine Learning Intern &amp; AI Fluency Intern</h3>
+              <p class="timeline-org">FlyRank.ai</p>
+              <div class="cred-ids">
+                <span class="id-pill">ID: FR-D11-49C64-5E4F3</span>
+                <span class="id-pill">ID: FR-D11-C58B7-4AE25</span>
+              </div>
+            </article>
+          </li>
+
+          <li class="timeline-item reveal">
+            <span class="timeline-marker marker-event" aria-hidden="true"></span>
+            <article class="glass-card timeline-card">
+              <div class="timeline-top">
+                <span class="type-badge badge-event">Conference</span>
+                <time class="timeline-date">Sep 2026</time>
+              </div>
+              <h3>TechCon&rsquo;26 Participant</h3>
+              <p class="timeline-org">Kerala Startup Mission, InfoPark Kochi</p>
+              <div class="cred-ids">
+                <span class="id-pill">Cert: TC26KHUTFM</span>
+              </div>
+            </article>
+          </li>
+
+          <li class="timeline-item reveal">
+            <span class="timeline-marker marker-event" aria-hidden="true"></span>
+            <article class="glass-card timeline-card">
+              <div class="timeline-top">
+                <span class="type-badge badge-event">Session</span>
+                <time class="timeline-date">Aug 2026</time>
+              </div>
+              <h3>Student Research Grants &amp; Funding Opportunities</h3>
+              <p class="timeline-org">R&amp;D Cell &amp; IIC, College of Engineering Perumon</p>
+            </article>
+          </li>
+
+          <li class="timeline-item reveal">
+            <span class="timeline-marker marker-intern" aria-hidden="true"></span>
+            <article class="glass-card timeline-card">
+              <div class="timeline-top">
+                <span class="type-badge badge-intern">Internship</span>
+                <time class="timeline-date">Jun 2026 – Jul 2026</time>
+              </div>
+              <h3>UI/UX Designing Intern</h3>
+              <p class="timeline-org">Thiranex</p>
+              <div class="cred-ids">
+                <span class="id-pill">ID: THX-JUN2226-125</span>
+              </div>
+            </article>
+          </li>
+
+          <li class="timeline-item reveal">
+            <span class="timeline-marker marker-intern" aria-hidden="true"></span>
+            <article class="glass-card timeline-card">
+              <div class="timeline-top">
+                <span class="type-badge badge-intern">Internship</span>
+                <time class="timeline-date">Jun 2026 – Jul 2026</time>
+              </div>
+              <h3>AI &amp; ML Intern (2-Week Program)</h3>
+              <p class="timeline-org">Qnayds LLP</p>
+              <div class="cred-ids">
+                <span class="id-pill">Ref: AC0033</span>
+              </div>
+            </article>
+          </li>
+
+          <li class="timeline-item reveal">
+            <span class="timeline-marker marker-hack" aria-hidden="true"></span>
+            <article class="glass-card timeline-card">
+              <div class="timeline-top">
+                <span class="type-badge badge-hack">Hackathon</span>
+                <time class="timeline-date">Jan 2025</time>
+              </div>
+              <h3>INNOVATHON-25 Participant</h3>
+              <p class="timeline-org">CSI VAST Chapter</p>
+            </article>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 5. Projects Section -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-heading-row reveal">
+          <div>
+            <span class="section-eyebrow">04 / Selected Work</span>
+            <h2 class="section-title">Deployed Projects</h2>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Filter projects by category">
+            <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" class="filter-btn" data-filter="web" aria-pressed="false">Web</button>
+            <button type="button" class="filter-btn" data-filter="ai" aria-pressed="false">AI</button>
+            <button type="button" class="filter-btn" data-filter="systems" aria-pressed="false">Systems</button>
+          </div>
+        </div>
+
+        <p class="filter-status visually-hidden" id="filterStatus" role="status" aria-live="polite"></p>
+
+        <div class="projects-grid" id="projectsGrid">
+          <!-- Project 1: ResQRoute -->
+          <article class="glass-card project-card reveal" data-categories="systems ai web">
+            <div class="project-visual visual-resq" aria-hidden="true">
+              <svg viewBox="0 0 360 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="rq-line" x1="0" y1="0" x2="1" y2="0">
+                    <stop offset="0" stop-color="#22d3ee" />
+                    <stop offset="1" stop-color="#34d399" />
+                  </linearGradient>
+                </defs>
+                <g opacity="0.22" stroke="currentColor" stroke-width="1">
+                  <path d="M0 30h360M0 75h360M0 120h360M60 0v150M140 0v150M220 0v150M300 0v150" />
+                </g>
+                <circle cx="178" cy="78" r="34" fill="#ef4444" fill-opacity="0.18" stroke="#f87171" stroke-dasharray="4 4" stroke-width="1.5" />
+                <path d="M40 112 C90 112, 100 36, 175 30 C245 24, 260 66, 320 44" stroke="url(#rq-line)" stroke-width="3.2" stroke-linecap="round" />
+                <path d="M40 112 L178 78 L320 44" stroke="#f87171" stroke-opacity="0.45" stroke-width="1.5" stroke-dasharray="5 5" />
+                <circle cx="40" cy="112" r="6" fill="#22d3ee" />
+                <circle cx="320" cy="44" r="7" fill="#34d399" />
+                <circle cx="320" cy="44" r="13" stroke="#34d399" stroke-opacity="0.4" stroke-width="2" />
+              </svg>
+              <span class="visual-tag">LIVE &bull; RENDER</span>
+            </div>
+
+            <div class="project-body">
+              <div class="project-cats">
+                <span class="cat-pill">Systems</span>
+                <span class="cat-pill">AI</span>
+                <span class="cat-pill">Web</span>
+              </div>
+              <h3 class="project-title">ResQRoute — Real-Time Hazard-Aware Routing</h3>
+              <p class="project-desc">
+                Disaster-response evacuation and dispatch platform using dynamic risk-weighted A* routing with Shapely hazard polygon penalties, objective multi-factor SOS triage scoring, and real-time WebSocket GIS telemetry.
+              </p>
+              <ul class="tech-list" aria-label="Technologies used">
+                <li>Python</li>
+                <li>FastAPI</li>
+                <li>NetworkX</li>
+                <li>WebSockets</li>
+                <li>Leaflet.js</li>
+              </ul>
+              <div class="project-actions">
+                <a href="https://resqroute-real-time-hazard-aware.onrender.com" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">
+                  <span>Live Demo</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17 17 7M7 7h10v10"></path>
+                  </svg>
+                </a>
+                <a href="https://github.com/jagantj28-wq" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-secondary">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.75 2.68 1.25 3.33.95.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.8 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.26 5.68.41.35.78 1.05.78 2.12 0 1.53-.01 2.77-.01 3.15 0 .31.21.67.8.55A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"></path>
+                  </svg>
+                  <span>GitHub</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: Personal Knowledge Assistant -->
+          <article class="glass-card project-card reveal" data-categories="ai web">
+            <div class="project-visual visual-pka" aria-hidden="true">
+              <svg viewBox="0 0 360 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <g stroke="#818cf8" stroke-opacity="0.55" stroke-width="1.6">
+                  <line x1="88" y1="54" x2="180" y2="76" />
+                  <line x1="180" y1="76" x2="274" y2="46" />
+                  <line x1="180" y1="76" x2="262" y2="112" />
+                  <line x1="180" y1="76" x2="96" y2="112" />
+                  <line x1="88" y1="54" x2="96" y2="112" />
+                  <line x1="274" y1="46" x2="262" y2="112" />
+                </g>
+                <circle cx="180" cy="76" r="20" fill="#818cf8" fill-opacity="0.24" stroke="#818cf8" stroke-width="2" />
+                <circle cx="180" cy="76" r="7" fill="#c4b5fd" />
+                <circle cx="88" cy="54" r="10" fill="#22d3ee" fill-opacity="0.22" stroke="#22d3ee" stroke-width="1.6" />
+                <circle cx="274" cy="46" r="12" fill="#34d399" fill-opacity="0.22" stroke="#34d399" stroke-width="1.6" />
+                <circle cx="262" cy="112" r="9" fill="#818cf8" fill-opacity="0.25" stroke="#a5b4fc" stroke-width="1.5" />
+                <circle cx="96" cy="112" r="9" fill="#22d3ee" fill-opacity="0.22" stroke="#67e8f9" stroke-width="1.5" />
+              </svg>
+              <span class="visual-tag">LIVE &bull; RENDER</span>
+            </div>
+
+            <div class="project-body">
+              <div class="project-cats">
+                <span class="cat-pill">AI</span>
+                <span class="cat-pill">Web</span>
+              </div>
+              <h3 class="project-title">Personal Knowledge Assistant</h3>
+              <p class="project-desc">
+                Multi-modal &ldquo;Second Brain&rdquo; combining hybrid RAG (FAISS vector search + Reciprocal Rank Fusion), an adaptive Gemini/offline NLP dual engine, SuperMemo SM-2 spaced repetition, AI quizzes, and ReactFlow concept graphs.
+              </p>
+              <ul class="tech-list" aria-label="Technologies used">
+                <li>Python</li>
+                <li>FastAPI</li>
+                <li>React</li>
+                <li>FAISS</li>
+                <li>Gemini API</li>
+              </ul>
+              <div class="project-actions">
+                <a href="https://personal-knowledge-assistant-1-t6mh.onrender.com/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">
+                  <span>Live Demo</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17 17 7M7 7h10v10"></path>
+                  </svg>
+                </a>
+                <a href="https://github.com/jagantj28-wq" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-secondary">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.75 2.68 1.25 3.33.95.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.8 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.26 5.68.41.35.78 1.05.78 2.12 0 1.53-.01 2.77-.01 3.15 0 .31.21.67.8.55A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"></path>
+                  </svg>
+                  <span>GitHub</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: App Development Project -->
+          <article class="glass-card project-card reveal" data-categories="web ai">
+            <div class="project-visual visual-app" aria-hidden="true">
+              <svg viewBox="0 0 360 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="48" y="24" width="264" height="106" rx="12" fill="currentColor" fill-opacity="0.06" stroke="currentColor" stroke-opacity="0.22" stroke-width="1.5" />
+                <circle cx="68" cy="40" r="3.5" fill="#f87171" />
+                <circle cx="80" cy="40" r="3.5" fill="#fbbf24" />
+                <circle cx="92" cy="40" r="3.5" fill="#34d399" />
+                <rect x="68" y="58" width="96" height="54" rx="6" fill="#22d3ee" fill-opacity="0.16" stroke="#22d3ee" stroke-opacity="0.5" />
+                <rect x="178" y="58" width="114" height="14" rx="4" fill="currentColor" fill-opacity="0.22" />
+                <rect x="178" y="80" width="88" height="10" rx="4" fill="currentColor" fill-opacity="0.14" />
+                <rect x="178" y="98" width="66" height="14" rx="7" fill="#34d399" fill-opacity="0.45" />
+              </svg>
+              <span class="visual-tag">LIVE &bull; RENDER</span>
+            </div>
+
+            <div class="project-body">
+              <div class="project-cats">
+                <span class="cat-pill">Web</span>
+                <span class="cat-pill">AI</span>
+              </div>
+              <h3 class="project-title">App Development Project</h3>
+              <p class="project-desc">
+                Full-stack AI Resume &amp; Portfolio Studio (FolioForge AI) with secure session authentication, prompt-to-portfolio synthesis, customizable print-ready templates, and one-click HTML, Markdown, JSON, and PDF exports.
+              </p>
+              <ul class="tech-list" aria-label="Technologies used">
+                <li>React 19</li>
+                <li>Vite</li>
+                <li>Express</li>
+                <li>Node SQLite</li>
+              </ul>
+              <div class="project-actions">
+                <a href="https://app-development-xjvu.onrender.com" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">
+                  <span>Live Demo</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17 17 7M7 7h10v10"></path>
+                  </svg>
+                </a>
+                <a href="https://github.com/jagantj28-wq" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-secondary">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.75 2.68 1.25 3.33.95.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.8 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.26 5.68.41.35.78 1.05.78 2.12 0 1.53-.01 2.77-.01 3.15 0 .31.21.67.8.55A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"></path>
+                  </svg>
+                  <span>GitHub</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4: RGSQ Project -->
+          <article class="glass-card project-card reveal" data-categories="web systems">
+            <div class="project-visual visual-rgsq" aria-hidden="true">
+              <svg viewBox="0 0 360 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="64" y="34" width="68" height="82" rx="10" fill="#22d3ee" fill-opacity="0.14" stroke="#22d3ee" stroke-opacity="0.5" stroke-width="1.5" />
+                <rect x="146" y="34" width="68" height="82" rx="10" fill="#818cf8" fill-opacity="0.14" stroke="#818cf8" stroke-opacity="0.5" stroke-width="1.5" />
+                <rect x="228" y="34" width="68" height="82" rx="10" fill="#34d399" fill-opacity="0.14" stroke="#34d399" stroke-opacity="0.5" stroke-width="1.5" />
+                <path d="M132 75h14M214 75h14" stroke="currentColor" stroke-opacity="0.5" stroke-width="2" stroke-linecap="round" />
+                <circle cx="98" cy="75" r="10" fill="#22d3ee" fill-opacity="0.45" />
+                <circle cx="180" cy="75" r="10" fill="#818cf8" fill-opacity="0.45" />
+                <circle cx="262" cy="75" r="10" fill="#34d399" fill-opacity="0.45" />
+              </svg>
+              <span class="visual-tag">LIVE &bull; RENDER</span>
+            </div>
+
+            <div class="project-body">
+              <div class="project-cats">
+                <span class="cat-pill">Web</span>
+                <span class="cat-pill">Systems</span>
+              </div>
+              <h3 class="project-title">RGSQ Project</h3>
+              <p class="project-desc">
+                Live deployed web application hosted on Render. Open the live demo to explore the application directly, or visit GitHub to browse source repositories and updates.
+              </p>
+              <ul class="tech-list" aria-label="Deployment details">
+                <li>Web App</li>
+                <li>Render</li>
+                <li>Full-Stack</li>
+              </ul>
+              <div class="project-actions">
+                <a href="https://project-rgsq.onrender.com" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">
+                  <span>Live Demo</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17 17 7M7 7h10v10"></path>
+                  </svg>
+                </a>
+                <a href="https://github.com/jagantj28-wq" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-secondary">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.75 2.68 1.25 3.33.95.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.8 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.26 5.68.41.35.78 1.05.78 2.12 0 1.53-.01 2.77-.01 3.15 0 .31.21.67.8.55A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"></path>
+                  </svg>
+                  <span>GitHub</span>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Certifications Section (minimal credential cards, no modal or "View All" button) -->
+    <section id="certifications" class="section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-eyebrow">05 / Credentials</span>
+          <h2 class="section-title">Certifications</h2>
+        </div>
+
+        <div class="certs-grid">
+          <article class="glass-card cert-card reveal">
+            <div class="cert-meta-row">
+              <span class="cert-issuer">Oracle University</span>
+              <time class="cert-date">Aug 2026</time>
+            </div>
+            <h3 class="cert-title">Oracle Agentic AI Certified Foundations Associate</h3>
+            <span class="id-pill">ID: 330645979AA126OFA</span>
+          </article>
+
+          <article class="glass-card cert-card reveal">
+            <div class="cert-meta-row">
+              <span class="cert-issuer">freeCodeCamp &amp; Microsoft</span>
+              <time class="cert-date">Jul 2026</time>
+            </div>
+            <h3 class="cert-title">Foundational C# with Microsoft</h3>
+          </article>
+
+          <article class="glass-card cert-card reveal">
+            <div class="cert-meta-row">
+              <span class="cert-issuer">GeeksforGeeks</span>
+              <span class="cert-date">Verified</span>
+            </div>
+            <h3 class="cert-title">Building Generative AI Apps to Talk to Your Data</h3>
+          </article>
+
+          <article class="glass-card cert-card reveal">
+            <div class="cert-meta-row">
+              <span class="cert-issuer">Kaggle</span>
+              <time class="cert-date">Dec 2026</time>
+            </div>
+            <h3 class="cert-title">Intro to Machine Learning</h3>
+          </article>
+
+          <article class="glass-card cert-card reveal">
+            <div class="cert-meta-row">
+              <span class="cert-issuer">MeitY &amp; NASSCOM FutureSkills Prime</span>
+              <time class="cert-date">Apr 2025</time>
+            </div>
+            <h3 class="cert-title">Digital 101 (30 Hours) — Gold (85%)</h3>
+            <span class="id-pill">FSP/2025/4/10202680</span>
+          </article>
+
+          <article class="glass-card cert-card reveal">
+            <div class="cert-meta-row">
+              <span class="cert-issuer">Spoken Tutorial, IIT Bombay</span>
+              <time class="cert-date">Feb 2025</time>
+            </div>
+            <h3 class="cert-title">Python 3.4.3 Training (80%, 4 Credits)</h3>
+            <span class="id-pill">4224226EB7</span>
+          </article>
+
+          <article class="glass-card cert-card reveal">
+            <div class="cert-meta-row">
+              <span class="cert-issuer">Spoken Tutorial, IIT Bombay</span>
+              <time class="cert-date">Apr 2025</time>
+            </div>
+            <h3 class="cert-title">C Training (2 Credits)</h3>
+            <span class="id-pill">4224226DCU</span>
+          </article>
+
+          <article class="glass-card cert-card reveal">
+            <div class="cert-meta-row">
+              <span class="cert-issuer">IndeepTech</span>
+              <time class="cert-date">Jun 2025</time>
+            </div>
+            <h3 class="cert-title">Python for Data Science (5-Day Workshop)</h3>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Activities & Community Section -->
+    <section id="activities" class="section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-eyebrow">06 / Community</span>
+          <h2 class="section-title">Activities &amp; Community</h2>
+        </div>
+
+        <div class="activities-grid">
+          <article class="glass-card activity-card reveal">
+            <div class="activity-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+              </svg>
+            </div>
+            <div>
+              <span class="activity-role">Member</span>
+              <h3 class="activity-title">TinkerHub Community</h3>
+              <p class="activity-desc">Active peer learner and community member engaged with technology workshops, collaborative builds, and student developer initiatives.</p>
+            </div>
+          </article>
+
+          <article class="glass-card activity-card reveal">
+            <div class="activity-icon icon-heart" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path>
+              </svg>
+            </div>
+            <div>
+              <span class="activity-role">Voluntary Blood Donor &bull; Mar 2025</span>
+              <h3 class="activity-title">VAST / KSACS &amp; KSBTC</h3>
+              <p class="activity-desc">Contributed as a voluntary blood donor in the campus drive organized with Kerala State AIDS Control Society (KSACS) &amp; Kerala State Blood Transfusion Council (KSBTC).</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Contact Section -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-eyebrow">07 / Get in Touch</span>
+          <h2 class="section-title">Contact Me</h2>
+        </div>
+
+        <div class="contact-grid">
+          <div class="glass-card contact-info reveal">
+            <h3 class="card-heading">Let&rsquo;s connect</h3>
+            <p class="contact-lead">
+              Open to internships, collaborative AI/ML and full-stack builds, hackathons, and software engineering opportunities.
+            </p>
+
+            <div class="copy-email-box">
+              <div>
+                <span class="email-label">Direct Email</span>
+                <a href="mailto:jagantj28@gmail.com" id="contact-email" class="email-value">jagantj28@gmail.com</a>
+              </div>
+              <span class="copy">
+                <button type="button" class="btn btn-sm btn-secondary copy-button" command="--copy" commandfor="contact-email" aria-label="Copy email address jagantj28@gmail.com">
+                  <svg class="icon-copy" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="9" y="9" width="13" height="13" rx="2"></rect>
+                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                  </svg>
+                  <svg class="icon-check" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                  <span>Copy</span>
+                </button>
+                <span class="tip" role="status"></span>
+              </span>
+            </div>
+
+            <div class="contact-meta-list">
+              <div class="contact-meta-item">
+                <span class="meta-label">Location</span>
+                <span class="meta-value">Thrissur, Kerala, India</span>
+              </div>
+              <div class="contact-meta-item">
+                <span class="meta-label">GitHub</span>
+                <a href="https://github.com/jagantj28-wq" target="_blank" rel="noopener noreferrer" class="meta-link">github.com/jagantj28-wq</a>
+              </div>
+              <div class="contact-meta-item">
+                <span class="meta-label">LinkedIn</span>
+                <a href="https://www.linkedin.com/in/jagan-thozhuthumparambil-jiju-8356463a3" target="_blank" rel="noopener noreferrer" class="meta-link">jagan-thozhuthumparambil-jiju</a>
+              </div>
+            </div>
+          </div>
+
+          <form id="contactForm" class="glass-card contact-form reveal" action="mailto:jagantj28@gmail.com" method="post" enctype="text/plain">
+            <div class="field">
+              <label for="senderName">Name</label>
+              <input
+                type="text"
+                id="senderName"
+                name="name"
+                required
+                minlength="2"
+                autocomplete="name"
+                placeholder="Your full name"
+                data-error="name-error"
+              />
+              <div id="name-error" class="error-msg">
+                <span role="img" aria-label="Error">!</span> Please enter your name (at least 2 characters).
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="senderEmail">Email</label>
+              <span id="senderEmail-hint" class="field-hint">Format: you@example.com</span>
+              <input
+                type="email"
+                id="senderEmail"
+                name="email"
+                required
+                autocomplete="email"
+                placeholder="you@example.com"
+                aria-describedby="senderEmail-hint"
+                data-error="email-error"
+              />
+              <div id="email-error" class="error-msg">
+                <span role="img" aria-label="Error">!</span> Enter an email address in the format you@example.com.
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="senderMessage">Message</label>
+              <textarea
+                id="senderMessage"
+                name="message"
+                rows="4"
+                required
+                minlength="10"
+                placeholder="Tell me about your project, role, or collaboration idea..."
+                data-error="message-error"
+              ></textarea>
+              <div id="message-error" class="error-msg">
+                <span role="img" aria-label="Error">!</span> Please write a short message (at least 10 characters).
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block">
+              <span>Send Message to jagantj28@gmail.com</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="22" y1="2" x2="11" y2="13"></line>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+              </svg>
+            </button>
+
+            <p class="form-note">Opens your default email client pre-addressed to <strong>jagantj28@gmail.com</strong>.</p>
+            <div id="formFeedback" class="form-feedback" role="status" aria-live="polite" hidden></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">&copy; 2026 Jagan Thozhuthumparambil Jiju</p>
+      <div class="footer-links">
+        <a href="https://github.com/jagantj28-wq" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/jagan-thozhuthumparambil-jiju-8356463a3" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="mailto:jagantj28@gmail.com">Email</a>
+        <a href="#top" class="back-to-top">Back to top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Fallback Resume Preview & Print-to-PDF Modal Dialog -->
+  <dialog id="resumeDialog" class="resume-dialog" closedby="any" aria-labelledby="resumeDialogTitle">
+    <div class="resume-dialog-toolbar">
+      <h2 id="resumeDialogTitle">Resume — Jagan Thozhuthumparambil Jiju</h2>
+      <div class="resume-toolbar-actions">
+        <a href="./resume.pdf" download="Jagan_Thozhuthumparambil_Jiju_Resume.pdf" class="btn btn-sm btn-primary">Download PDF</a>
+        <button type="button" class="btn btn-sm btn-secondary" id="printResumeBtn">Print / Save as PDF</button>
+        <button type="button" class="icon-btn" id="closeResumeBtn" aria-label="Close resume preview">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M18 6 6 18M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="resume-sheet" id="printableResume">
+      <header class="rs-header">
+        <h3>Jagan Thozhuthumparambil Jiju</h3>
+        <p class="rs-role">B.Tech CSE Student | AI/ML, Agentic AI, Full-Stack &amp; UI/UX Developer</p>
+        <p class="rs-contact">Thrissur, Kerala, India &bull; jagantj28@gmail.com &bull; github.com/jagantj28-wq</p>
+      </header>
+
+      <div class="rs-section">
+        <h4>Education</h4>
+        <p><strong>B.Tech in Computer Science &amp; Engineering (2024 – 2028)</strong> — Vidya Academy of Science and Technology, Thrissur</p>
+        <p>APJ Abdul Kalam Technological University (KTU) &bull; Current CGPA: <strong>8.39 / 10</strong></p>
+      </div>
+
+      <div class="rs-section">
+        <h4>Skills</h4>
+        <p><strong>Languages:</strong> C, C#, Python</p>
+        <p><strong>Domains:</strong> Agentic AI, Machine Learning, Generative AI / RAG, Full-Stack Web Dev, UI/UX Design, Data Analytics</p>
+      </div>
+
+      <div class="rs-section">
+        <h4>Experience &amp; Internships</h4>
+        <ul>
+          <li><strong>Machine Learning Intern &amp; AI Fluency Intern</strong> — FlyRank.ai (Jul 2026 – Oct 2026 | IDs: FR-D11-49C64-5E4F3, FR-D11-C58B7-4AE25)</li>
+          <li><strong>UI/UX Designing Intern</strong> — Thiranex (Jun 2026 – Jul 2026 | ID: THX-JUN2226-125)</li>
+          <li><strong>AI &amp; ML Intern (2-Week Program)</strong> — Qnayds LLP (Jun 2026 – Jul 2026 | Ref: AC0033)</li>
+        </ul>
+      </div>
+
+      <div class="rs-section">
+        <h4>Deployed Projects</h4>
+        <ul>
+          <li><strong>ResQRoute — Real-Time Hazard-Aware Routing:</strong> Dynamic risk-weighted A* evacuation routing, SOS triage &amp; WebSocket GIS dispatch.</li>
+          <li><strong>Personal Knowledge Assistant:</strong> Hybrid RAG (FAISS + RRF), Gemini / offline NLP dual engine, SM-2 spaced repetition &amp; concept graphs.</li>
+          <li><strong>App Development Project (FolioForge AI):</strong> Full-stack AI Resume &amp; Portfolio Studio with React 19, Express &amp; Node SQLite.</li>
+          <li><strong>RGSQ Project:</strong> Deployed web application hosted on Render.</li>
+        </ul>
+      </div>
+
+      <div class="rs-section">
+        <h4>Certifications</h4>
+        <ul>
+          <li>Oracle Agentic AI Certified Foundations Associate — Oracle University (Aug 2026 | 330645979AA126OFA)</li>
+          <li>Foundational C# with Microsoft — freeCodeCamp &amp; Microsoft (Jul 2026)</li>
+          <li>Building Generative AI Apps to Talk to Your Data — GeeksforGeeks</li>
+          <li>Intro to Machine Learning — Kaggle (Dec 2026)</li>
+          <li>Digital 101 (30 Hours) — Gold (85%) — MeitY &amp; NASSCOM FutureSkills Prime (Apr 2025 | FSP/2025/4/10202680)</li>
+          <li>Python 3.4.3 Training (80%, 4 Credits) — Spoken Tutorial, IIT Bombay (Feb 2025 | 4224226EB7)</li>
+          <li>C Training (2 Credits) — Spoken Tutorial, IIT Bombay (Apr 2025 | 4224226DCU)</li>
+          <li>Python for Data Science (5-Day Workshop) — IndeepTech (Jun 2025)</li>
+        </ul>
+      </div>
+
+      <div class="rs-section">
+        <h4>Events &amp; Community</h4>
+        <ul>
+          <li>Digital Twins in Robotics — IEEE RAS Kerala Chapter (Nov 2026)</li>
+          <li>TechCon&rsquo;26 Participant — Kerala Startup Mission, InfoPark Kochi (Sep 2026 | Cert: TC26KHUTFM)</li>
+          <li>Student Research Grants &amp; Funding Opportunities — R&amp;D Cell &amp; IIC, CE Perumon (Aug 2026)</li>
+          <li>INNOVATHON-25 Participant — CSI VAST Chapter (Jan 2025)</li>
+          <li>Member — TinkerHub Community &bull; Voluntary Blood Donor — VAST / KSACS &amp; KSBTC (Mar 2025)</li>
+        </ul>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
